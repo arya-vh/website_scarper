@@ -1,0 +1,24 @@
+2026-02-17 13:01:30,654 INFO - Starting Book Scraping Process
+2026-02-17 13:01:32,255 INFO - Total pages found: 50
+2026-02-17 13:07:45,373 INFO - Starting Book Scraping Process
+2026-02-17 13:07:47,245 INFO - Total pages found: 50
+2026-02-17 13:09:08,077 INFO - Starting Book Scraping Process
+2026-02-17 13:09:09,372 INFO - Total pages found: 50
+2026-02-17 13:11:08,079 INFO - Scraping Complete!
+2026-02-17 13:11:08,080 INFO - Total books scraped: 1000
+2026-02-17 13:11:08,080 INFO - Errors encountered: 0
+2026-02-17 13:11:08,094 INFO - 
+Data saved successfully to: books_data.csv
+2026-02-17 13:11:08,094 INFO - Total records: 1000
+2026-02-17 13:11:08,096 INFO - Success Rate: 100.00%
+2026-02-17 13:11:38,583 INFO - Starting Book Scraping Process
+2026-02-17 13:11:39,880 INFO - Total pages found: 50
+2026-02-17 13:13:19,050 INFO - Scraping Complete!
+2026-02-17 13:13:19,051 INFO - Total books scraped: 1000
+2026-02-17 13:13:19,052 INFO - Errors encountered: 0
+2026-02-17 13:13:19,065 INFO - 
+Data saved successfully to: books_data.csv
+2026-02-17 13:13:19,066 INFO - Total records: 1000
+2026-02-17 13:13:19,068 INFO - Success Rate: 100.00%
+2026-02-17 16:27:24,004 INFO - Starting Book Scraping Process
+2026-02-17 16:27:25,598 INFO - Total pages found: 50
